@@ -1,0 +1,28 @@
+body{
+    background-color: black;
+    color: white;
+}
+
+h1{
+    text-align: center;
+    text-shadow: 5px 5px 5px rgb(20, 102, 31);
+}
+ 
+h2{
+    text-align: center;
+    text-shadow: 5px 5px 5px green;
+}
+h3{
+    text-align: center;
+    text-shadow: 5px 5px 5px green;
+}
+
+h4{
+    text-shadow: 5px 5px 5px green;
+    text-align: center;
+}
+
+p{
+    text-align: center;
+    
+}
